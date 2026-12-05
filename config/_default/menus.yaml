@@ -10,7 +10,10 @@ main:
   - name: Experiences
     url: '/experiences'
     weight: 11
-  - name: Robotic
+  - name: Research
+    url: '#research'
+    weight: 14
+  - name: Robotics
     url: '/robotic'
     weight: 15
   - name: Posts

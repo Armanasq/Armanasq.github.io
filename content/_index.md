@@ -11,25 +11,20 @@ sections:
       title: Biography
       # Choose a user profile to display (a folder name within `content/authors/`)
       username: admin
-  - block: markdown
+  - block: collection
     id: research
     content:
       title: Robotics and state estimation
       text: |-
-        Research code and experimental studies in inertial navigation, localization and robot autonomy.
-
-        | Project | Focus |
-        |---|---|
-        | [qnav](https://github.com/Armanasq/qnav) | Quaternion and rotation mathematics, reference frames, geodesy and state-estimation primitives. |
-        | [Go2 navigation simulation](https://github.com/Armanasq/go2-nav-sim) | ROS 2 and Gazebo navigation, sensor-based odometry and recorded mission evaluation. |
-        | [Robot state-estimation studies](https://github.com/Armanasq/robot-state-estimation-studies) | Controlled comparisons of visual, inertial and LiDAR methods. |
-        | [VIO health monitoring](https://github.com/Armanasq/vio-health-monitor-ros2) | Preregistered estimator-health study with explicit negative findings. |
-        | [Oxford Spires trajectory recovery](https://github.com/Armanasq/oxford-spires-cc01-ground-truth) | Recovery and independent verification of a withdrawn reference trajectory. |
-        | [LiDAR ground-truth audit](https://github.com/Armanasq/lidar-ground-truth-audit) | Study of map-registration residuals and reference-trajectory uncertainty. |
-
-        [Research repositories](https://github.com/Armanasq) include source, experiment records and limitations; the listed simulations and research prototypes are not claims of validated production deployment.
+        Navigation, sensor fusion and estimator reliability. Selected implementations and experiments, with their source code and evaluation records.
+      filters:
+        folders:
+          - robotics-projects
+      count: 4
     design:
-      columns: '2'
+      columns: '1'
+      view: showcase
+      flip_alt_rows: true
   - block: collection
     content:
       title: Recent Publications

@@ -1,0 +1,48 @@
+name: Site preview checks
+
+on:
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  preview:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    env:
+      HUGO_VERSION: 0.111.3
+      HUGO_ENVIRONMENT: production
+      HUGO_ENV: production
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          submodules: recursive
+          fetch-depth: 0
+      - name: Install Hugo Extended
+        run: |
+          wget -O /tmp/hugo.deb https://github.com/gohugoio/hugo/releases/download/v${HUGO_VERSION}/hugo_extended_${HUGO_VERSION}_linux-amd64.deb
+          sudo dpkg -i /tmp/hugo.deb
+      - name: Install Dart Sass
+        run: sudo snap install dart-sass-embedded
+      - name: Install Node dependencies when locked
+        run: |
+          if [ -f package-lock.json ] || [ -f npm-shrinkwrap.json ]; then
+            npm ci
+          fi
+      - name: Build preview
+        run: hugo --gc --minify --baseURL https://armanasq.github.io/
+      - name: Verify published research pages
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          root = Path("public")
+          home = (root / "index.html").read_text(encoding="utf-8")
+          for slug in ("go2", "oxford-spires", "state-estimation", "vio-health"):
+              page = root / "robotics-projects" / slug
+              assert (page / "index.html").is_file(), f"Missing page: {slug}"
+              assert list(page.glob("featured*")), f"Missing featured image: {slug}"
+              assert f"/robotics-projects/{slug}/" in home, f"Missing homepage link: {slug}"
+          print("Verified four research pages, images and homepage links.")
+          PY
