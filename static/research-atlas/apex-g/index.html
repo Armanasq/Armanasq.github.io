@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f6f6f2">
+<meta name="description" content="APEX-G research corpus, primary-paper evidence and synthesis.">
+<title>APEX-G · Research Workspace</title>
+<link rel="stylesheet" href="../styles.css">
+</head>
+<body data-project="apex-g">
+<a class="skip-link" href="#content">Skip to project content</a>
+<div class="shell">
+  <aside class="sidebar" aria-label="APEX-G navigation">
+    <a href="https://github.com/Armanasq/APEX-G" class="rail-back" target="_blank" rel="noopener noreferrer"><span class="rail-back-glyph" aria-hidden="true">↗</span> APEX-G source</a>
+    <div class="brand">
+      <span class="brand-mark" aria-hidden="true">AG</span>
+      <div class="brand-copy"><span class="brand-edition">01 / RESEARCH</span><strong>APEX-G</strong><small>Research literature</small></div>
+    </div>
+    <div class="nav-caption">WORKSPACE</div>
+    <nav id="nav" class="project-nav" aria-label="APEX-G sections">
+      <button type="button" data-page="overview" class="nav-item active"><span class="nav-index" aria-hidden="true">01</span><span class="nav-text">Overview</span><span class="nav-caret" aria-hidden="true">›</span></button>
+      <button type="button" data-page="papers" class="nav-item"><span class="nav-index" aria-hidden="true">02</span><span class="nav-text">Paper registry</span><span class="nav-caret" aria-hidden="true">›</span></button>
+      <button type="button" data-page="evidence" class="nav-item"><span class="nav-index" aria-hidden="true">03</span><span class="nav-text">Evidence explorer</span><span class="nav-caret" aria-hidden="true">›</span></button>
+      <button type="button" data-page="synthesis" class="nav-item"><span class="nav-index" aria-hidden="true">04</span><span class="nav-text">Synthesis & gaps</span><span class="nav-caret" aria-hidden="true">›</span></button>
+      <button type="button" data-page="repository" class="nav-item"><span class="nav-index" aria-hidden="true">05</span><span class="nav-text">Repository & sync</span><span class="nav-caret" aria-hidden="true">›</span></button>
+    </nav>
+    <div class="sidebar-bottom">
+      <div class="rail-meta-label">SOURCE OF TRUTH</div>
+      <a href="https://github.com/Armanasq/APEX-G" target="_blank" rel="noopener noreferrer">APEX-G / main ↗</a>
+      <small><span class="status-dot"></span>Source-controlled scientific evidence</small>
+    </div>
+  </aside>
+  <div class="main">
+    <header class="topbar">
+      <div class="crumb"><a href="./" class="project-home">APEX-G</a><span class="crumb-sep">/</span><span>Research workspace</span><span class="crumb-sep">/</span><strong id="breadcrumb">Overview</strong></div>
+      <div class="top-actions">
+        <span id="sync-status" role="status" class="sync-status sync-stale">Checking published data</span>
+        <button type="button" id="refresh" class="button secondary">Refresh ↻</button>
+        <a class="button outline top-source" href="https://github.com/Armanasq/APEX-G" target="_blank" rel="noopener noreferrer">Source ↗</a>
+      </div>
+    </header>
+    <div class="topbar-sub"><span class="publication-note">APEX-G &nbsp;/&nbsp; SCIENTIFIC EVIDENCE</span><span id="snapshot-time" class="small-badge">Loading version…</span></div>
+    <main id="content" tabindex="-1"><div class="loading"><div class="loader" aria-hidden="true"></div>Reading project records…</div></main>
+    <footer class="footer"><span>Scientific review statuses follow APEX-G source records.</span><a href="https://github.com/Armanasq/APEX-G" target="_blank" rel="noopener noreferrer">Source repository ↗</a></footer>
+  </div>
+</div>
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+<script defer src="./boot.js"></script>
+<script defer src="../app.js"></script>
+</body>
+</html>

@@ -112,7 +112,7 @@ Leading enterprise AI solutions development at [app.ai-ark.com](https://app.ai-a
 - Engineered custom prompt templates with few-shot examples and structured output formatting for consistent response generation
 - Implemented query decomposition and Fusion RAG for handling vague and edge cases to improve retrieval accuracy
 - Integrated cross-encoder reranking to improve relevance scoring and improve final generation accuracy
-- Built API gateway interfacing with OpenAI, Anthropic, Google (Gemini), and local Ollama endpoints with automatic failover mechanisms
+- Built an API gateway integrating multiple hosted LLM providers and local Ollama endpoints, with automatic failover mechanisms
 - Implemented Flask-based backend with streaming responses and rate limiting
 - Added user feedback collection mechanism to continuously fine-tune retrieval parameters and improve answer quality through supervised learning
 
