@@ -33,7 +33,7 @@ Leading enterprise AI solutions development at [app.ai-ark.com](https://app.ai-a
 - Deployed hybrid search infrastructure in Qdrant combining dense vector embeddings, sparse vectors (BM25), and TF-IDF indexing for knowledge base and FAQ retrieval
 - Integrated HuggingFace Text Embeddings Inference (TEI) for production-grade embedding model deployment with optimized inference and dynamic batching
 
-### Financial Behavioral Analysis Systems | [GitHub](https://github.com/Armanasq/Financial-Behavioral-Classification-System)
+### Financial Behavioral Analysis Systems | [GitHub](https://github.com/ArmanAsgharpoor/Financial-Behavioral-Classification-System)
 - Led team of 6 engineers in developing classification systems for financial behavior analysis
 - Designed classifier architecture achieving 95.2% pattern detection accuracy
 - Built dual-classifier system (LLM & ensembles), achieving 95.2% pattern detection accuracy
@@ -165,10 +165,10 @@ Leading enterprise AI solutions development at [app.ai-ark.com](https://app.ai-a
 - Developed classification models using EfficientNet with 94% accuracy on Breast Cancer Wisconsin dataset
 - Created Mask R-CNN instance segmentation achieving 43.5 mAP on COCO dataset | [Kaggle Tutorial](https://www.kaggle.com/code/armanasgharpoor1993/coco-dataset-tutorial-image-segmentation)
 - Developed PyTorch training pipeline with distributed computing and custom medical image augmentation techniques
-- Built real-time ROS perception system for autonomous navigation with OpenCV | [GitHub](https://github.com/Armanasq/ros_robot_opencv)
+- Built real-time ROS perception system for autonomous navigation with OpenCV | [GitHub](https://github.com/ArmanAsgharpoor/ros_robot_opencv)
 - Published computer vision tutorials and documentation | [Example](https://armanasq.github.io/computer-vision/image-segementation/)
 - Developed PyTorch training pipelines with distributed computing, medical image augmentation, TensorRT optimization | [PyTorch Tutorial](https://github.com/Armanasq/Deep-Learning-Tutorial/blob/main/PyTorch/Deep_Neural_Network_Implementation_Using_PyTorch.ipynb)
-- Built ROS2 perception systems (depth estimation, object tracking) with KITTI dataset | [KITTI Tutorial](https://github.com/Armanasq/kitti-dataset-tutorial) | [ROS & OpenCV](https://github.com/Armanasq/ros_robot_opencv)
+- Built ROS2 perception systems (depth estimation, object tracking) with KITTI dataset | [KITTI Tutorial](https://github.com/Armanasq/kitti-dataset-tutorial) | [ROS & OpenCV](https://github.com/ArmanAsgharpoor/ros_robot_opencv)
 - Created advanced Python/CV tutorials | [Python Tutorial](https://github.com/Armanasq/Python-Programming-Starter) | [Segmentation Example 1](https://armanasq.github.io/computer-vision/image-segementation/) | [Segmentation Example 2](https://armanasq.github.io/computer-vision/image-segementation-coco/)
 
 ---

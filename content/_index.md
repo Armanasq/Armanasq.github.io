@@ -12,6 +12,20 @@ sections:
       # Choose a user profile to display (a folder name within `content/authors/`)
       username: admin
   - block: collection
+    id: research
+    content:
+      title: Robotics and state estimation
+      text: |-
+        Navigation, sensor fusion and estimator reliability. Selected implementations and experiments, with their source code and evaluation records.
+      filters:
+        folders:
+          - robotics-projects
+      count: 4
+    design:
+      columns: '1'
+      view: showcase
+      flip_alt_rows: true
+  - block: collection
     content:
       title: Recent Publications
       text: |-
